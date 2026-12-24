@@ -1,0 +1,18 @@
+newmtl cima
+Kd 1 1 1
+map_Kd cima.png
+newmtl baixo
+Kd 1 1 1
+map_Kd baixo.png
+newmtl frente
+Kd 1 1 1
+map_Kd frente.png
+newmtl tras
+Kd 1 1 1
+map_Kd tras.png
+newmtl direita
+Kd 1 1 1
+map_Kd direita.png
+newmtl esquerda
+Kd 1 1 1
+map_Kd esquerda.png
